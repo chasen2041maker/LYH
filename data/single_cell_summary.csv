@@ -1,0 +1,9 @@
+﻿v3_figure,v2_figure,feature,all,N,D,F,unit,source
+S4,9,major,31761,,,,cells,"3-22 caption, 1106"
+S5,10,hepatocyte,2116,,,,cells,"3-23 caption, 1111"
+5,11,myeloid,4774,1464,1924,1386,cells,"3-24 caption, 0804"
+S6,12,T_NK,4570,,,,cells,"3-25 caption, 1111"
+S6,12,CD8_Cyto_Tex_AUCell_matched,395,55,150,190,cells,3-25D
+6,13,Cxcl10_Cxcr3_sender_types_to_T,,2,7,2,cell types,3-26A
+S8,14,interaction_number,,,2667,2431,reported interactions,3-27A
+S8,14,interaction_strength,,,0.668,0.459,inferred total strength,3-27A

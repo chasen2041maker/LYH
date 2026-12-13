@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+build/
+~$*
+*.zip
+*.wsp
+*.fcs
+*.fastq*
+*.bam
+*.h5ad
+*.rds

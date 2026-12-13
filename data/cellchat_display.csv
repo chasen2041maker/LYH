@@ -1,0 +1,19 @@
+﻿pathway,sender,recipient,N_prob_x1000,D_prob_x1000,F_prob_x1000
+Cxcl10-Cxcr3,Cholangiocyte,T cell,,0.002,
+Cxcl10-Cxcr3,Endothelial cell,T cell,0.599,0.695,0.723
+Cxcl10-Cxcr3,Stellate cell,T cell,,0.002,
+Cxcl10-Cxcr3,Macrophage_DC,T cell,,0.021,
+Cxcl10-Cxcr3,NK cell,T cell,,0.004,
+Cxcl10-Cxcr3,Prolif. cell,T cell,0.005,0.002,0.004
+Cxcl10-Cxcr3,T cell,T cell,,0.021,
+MHC-I,B cell,T cell,1.172,1.230,2.610
+MHC-I,Cholangiocyte,T cell,0.077,0.165,0.120
+MHC-I,Endothelial cell,T cell,2.349,4.502,4.288
+MHC-I,Stellate cell,T cell,0.010,0.032,0.054
+MHC-I,Hepatocyte,T cell,0.130,0.156,0.259
+MHC-I,Macrophage_DC,T cell,0.996,1.838,1.572
+MHC-I,Mast cell,T cell,0.006,0.019,0.033
+MHC-I,NK cell,T cell,0.176,0.216,0.352
+MHC-I,Neutrophil,T cell,0.338,0.466,0.821
+MHC-I,Prolif. cell,T cell,0.123,0.174,0.186
+MHC-I,T cell,T cell,1.521,1.690,3.517
